@@ -1,200 +1,109 @@
+# Project 01: Introduction to Continuous-Time and Discrete-Time Signals
 
-# Wireless Communication Learning
-
-A structured, hands-on learning journey from the fundamentals of signals and systems to advanced wireless communications, 5G/6G technologies, radio propagation, and AI-driven wireless research.
-
-## About This Repository
-
-This repository documents a comprehensive learning programme designed to develop a strong theoretical and practical understanding of wireless communication systems.
-
-It combines fundamental engineering concepts, mathematical foundations, programming, simulations, and research-oriented projects.
-
-The learning approach emphasises:
-
-- Understanding physical principles before mathematical formalism.
-- Step-by-step mathematical derivations.
-- Python and MATLAB implementations.
-- Simulation-based experiments and visualisations.
-- Practical wireless engineering applications.
-- Research-oriented investigations and projects.
-
-The repository will evolve continuously as new subjects, projects, experiments, and research activities are completed.
-
-## Main Learning Areas
-
-### 1. Signals and Systems
-- Continuous-Time and Discrete-Time Signals
-- Signal Classification and Properties
-- Linear Time-Invariant Systems
-- Convolution
-- Fourier Series and Fourier Transform
-- Laplace Transform
-- Z-Transform
-- Sampling and Signal Reconstruction
-
-### 2. Digital Signal Processing
-- Discrete-Time Signal Processing
-- Digital Filters
-- FIR and IIR Filters
-- Spectral Analysis
-- Multirate Signal Processing
-- Adaptive Signal Processing
-- Time-Frequency Analysis
-
-### 3. Wireless Communications
-- Fundamentals of Wireless Communication
-- Communication System Models
-- Digital Modulation and Demodulation
-- Probability of Error and Detection
-- Wireless Channel Characteristics
-- Channel Coding
-- OFDM and MIMO
-- Link-Level Performance Analysis
-
-### 4. Radio Propagation and Channel Modelling
-- Electromagnetic Wave Propagation
-- Free-Space Propagation
-- Reflection, Diffraction and Scattering
-- Large-Scale and Small-Scale Fading
-- Path Loss Modelling
-- Radio Channel Characterisation
-- Ray Tracing
-- Propagation Prediction
-
-### 5. Antennas and RF Engineering
-- Antenna Fundamentals
-- Antenna Parameters and Radiation Patterns
-- Antenna Arrays
-- Beamforming
-- Active Antenna Systems
-- MIMO Antennas
-- RF System Fundamentals
-- Antenna Miniaturisation
-
-### 6. Mobile Communication Systems
-- GSM
-- UMTS
-- LTE
-- LTE-Advanced
-- 5G New Radio
-- Radio Access Network Architecture
-- Network Planning and Optimisation
-- Mobility Management
-
-### 7. 5G and 6G Technologies
-- 5G NR Physical Layer
-- Massive MIMO
-- Beam Management
-- Millimetre-Wave Communications
-- Sub-THz Communications
-- Integrated Sensing and Communications
-- Reconfigurable Intelligent Surfaces
-- AI-Native Wireless Networks
-- Emerging 6G Technologies
-
-### 8. Sionna and Wireless Simulation
-
-#### Sionna RT
-- Ray-Tracing Fundamentals
-- Scene Construction
-- Radio Propagation Simulation
-- Reflection, Diffraction and Scattering
-- Channel Impulse Response
-- Radio Map Generation
-
-#### Sionna PHY
-- Physical-Layer Simulation
-- Modulation and Demodulation
-- Channel Coding
-- OFDM
-- MIMO
-- Link-Level Performance Evaluation
-
-#### Sionna SYS
-- System-Level Simulation
-- Network Performance Evaluation
-- Resource Allocation
-- Multi-User Systems
-- Wireless Network Analysis
-
-### 9. AI and Machine Learning for Wireless Communications
-- Mathematical Foundations of Machine Learning
-- Supervised and Unsupervised Learning
-- Neural Networks
-- Deep Learning
-- CNN and ResNet Architectures
-- Attention Mechanisms
-- Explainable AI
-- Uncertainty Quantification
-- AI-Based Radio Propagation Prediction
-- Intelligent Wireless Network Optimisation
-
-## Practical Projects and Experiments
-
-Each project will combine relevant theoretical explanations, mathematical foundations, Python or MATLAB implementations, visualisations, and experimental results.
-
-Projects will be organised by technical subject and will progressively increase in complexity.
-
-## Development Environment and Tools
-
-| Tool | Purpose |
-|---|---|
-| Python | Scientific computing and programming |
-| MATLAB | Signal processing and engineering simulations |
-| Google Colab | Cloud-based development and GPU experiments |
-| NumPy and SciPy | Numerical and scientific computing |
-| Matplotlib and Seaborn | Data visualisation |
-| Scikit-learn | Machine learning |
-| Sionna | Wireless propagation and communication simulation |
-| GitHub | Source code, documentation and version control |
-
-## Repository Structure
-
-```text
-Wireless-Communication-Learning/
-│
-├── README.md
-│
-├── Signals-and-Systems/
-│
-├── Digital-Signal-Processing/
-│
-├── Wireless-Communications/
-│
-├── Radio-Propagation-and-Channel-Modelling/
-│
-├── Antennas-and-RF-Engineering/
-│
-├── Mobile-Communication-Systems/
-│
-├── 5G-and-6G/
-│
-├── Sionna/
-│   ├── RT/
-│   ├── PHY/
-│   └── SYS/
-│
-└── AI-and-Machine-Learning-for-Wireless/
-```
-
-## Learning Philosophy
-
-The programme follows a progressive, fundamentals-first approach:
-
-1. Understand the physical meaning of concepts before introducing mathematical formalism.
-2. Develop the necessary mathematical foundations when they are required.
-3. Derive important equations step by step.
-4. Implement theoretical concepts through Python and MATLAB.
-5. Validate understanding through experiments and simulations.
-6. Connect fundamental knowledge to real-world wireless engineering applications.
-7. Progress towards independent research and advanced system development.
-
-## Progress and Updates
-
-This repository is under continuous development. New learning materials, practical projects, simulations, and research implementations will be added progressively.
-
----
+**Subject:** Signals and Systems
 
 **Author:** Ahmad Mahbubul Alam
 
-**Main focus:** Wireless Communications, Signal Processing, Radio Propagation, Antennas, 5G/6G, Sionna, and AI for Wireless Systems.
+## 1. Overview
+
+This project introduces the fundamental concepts of continuous-time and discrete-time signals through mathematical analysis, Python implementation, and visualisation.
+
+A cosine signal is used as the primary example to explore signal generation, uniform sampling, and horizontal shifting in both the angle domain and the time domain.
+
+The project provides a practical foundation for understanding how continuous-time signals are represented and processed in digital systems.
+
+## 2. Learning Objectives
+
+By completing this project, I aim to:
+
+1. Understand the difference between continuous-time and discrete-time signals.
+2. Represent signals mathematically using independent variables.
+3. Generate continuous-time cosine signals using Python.
+4. Generate discrete-time signals through uniform sampling.
+5. Understand the relationship between sampling frequency and sampling period.
+6. Visualise continuous-time and discrete-time signals.
+7. Understand horizontal shifting in the angle domain.
+8. Relate phase shifts to time shifts in periodic signals.
+
+## 3. Signal Parameters
+
+The cosine signal used in the experiments is defined as:
+
+**Continuous-time signal:**
+
+\[
+x(t)=A\cos(2\pi ft+\phi)
+\]
+
+**Discrete-time signal:**
+
+\[
+x[n]=A\cos\left(2\pi f\frac{n}{f_s}+\phi\right)
+\]
+
+Where:
+
+- \(A\): Signal amplitude
+- \(f\): Signal frequency
+- \(f_s\): Sampling frequency
+- \(n\): Discrete-time sample index
+- \(t\): Continuous-time variable
+- \(\phi\): Initial phase
+
+## 4. Experiments and Visualisations
+
+### Figure 1: Continuous-Time and Discrete-Time Signals
+
+- Generate a continuous-time cosine signal.
+- Generate its discrete-time representation through uniform sampling.
+- Visualise both representations.
+- Understand the relationship between the sampling frequency and sampling period.
+
+### Figure 2: Horizontal Shifting in the Angle Domain
+
+- Generate a cosine signal in the angle domain.
+- Apply positive and negative horizontal shifts.
+- Visualise the effect of phase shifts.
+- Understand the relationship between phase and horizontal displacement.
+
+### Figure 3: Horizontal Shifting in the Time Domain
+
+- Convert angular displacement into time displacement.
+- Visualise the original and shifted cosine signals.
+- Understand the relationship between phase shift and time shift.
+
+## 5. Python Libraries
+
+- **NumPy:** Mathematical calculations and signal generation.
+- **Matplotlib:** Signal plotting and visualisation.
+
+## 6. Development Environment
+
+All Python implementations are developed and executed using **Google Colab**.
+
+The notebook can be opened directly from Google Colab or through this GitHub repository.
+
+## 7. Project Files
+
+| File | Description |
+|---|---|
+| `README.md` | Project documentation |
+| `project_01_continuous_discrete_signals.ipynb` | Python implementation and visualisations |
+
+## 8. Key Concepts Learned
+
+This project establishes the foundation for understanding:
+
+- Continuous-time and discrete-time representations.
+- Uniform sampling.
+- Sampling frequency and sampling period.
+- Phase and horizontal shifting.
+- Relationship between angular and time-domain representations.
+
+These concepts will be used in subsequent projects involving signal classification, signal transformations, and digital signal processing.
+
+---
+
+**Parent subject:** [Signals and Systems](../README.md)
+
+**Main repository:** [Wireless Communication Learning](../../README.md)
