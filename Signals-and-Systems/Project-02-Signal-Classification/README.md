@@ -1,7 +1,6 @@
 # Project 02: Signal Classification
 
-**Subject:** Signals and Systems
-
+**Subject:** Signals and Systems  
 **Author:** Ahmad Mahbubul Alam
 
 ## 1. Overview
@@ -24,51 +23,85 @@ Python will be used to generate, analyse, and visualise different types of signa
 ## 3. Topics and Experiments
 
 ### Experiment 1: Periodic and Aperiodic Signals
+
 - Continuous-time periodic signals.
 - Discrete-time periodic signals.
 - Fundamental period.
 - Periodicity after sampling.
 
 ### Experiment 2: Even and Odd Signals
+
 - Even and odd signal definitions.
 - Symmetry properties.
 - Even-odd decomposition.
 
 ### Experiment 3: Energy and Power Signals
+
 - Signal energy.
 - Average signal power.
 - Energy and power signal classification.
 
 ### Experiment 4: Deterministic and Random Signals
+
 - Deterministic signals.
 - Random signals.
 - Introduction to noise.
 
 ## 4. Mathematical Concepts
 
-Continuous-time periodicity:
+### Continuous-Time Periodicity
 
-x(t + T) = x(t)
+$$
+x(t+T)=x(t)
+$$
 
-Discrete-time periodicity:
+### Discrete-Time Periodicity
 
-x[n + N] = x[n]
+$$
+x[n+N]=x[n]
+$$
 
-Even signal:
+### Even Signal
 
-x(-t) = x(t)
+$$
+x(-t)=x(t)
+$$
 
-Odd signal:
+### Odd Signal
 
-x(-t) = -x(t)
+$$
+x(-t)=-x(t)
+$$
 
-Continuous-time energy:
+### Continuous-Time Signal Energy
 
-E = integral from -infinity to infinity of |x(t)|^2 dt
+$$
+E=\int_{-\infty}^{\infty}|x(t)|^2\,dt
+$$
 
-Discrete-time energy:
+### Discrete-Time Signal Energy
 
-E = sum over all n of |x[n]|^2
+$$
+E=\sum_{n=-\infty}^{\infty}|x[n]|^2
+$$
+
+### Average Signal Power
+
+For a continuous-time signal:
+
+$$
+P=\lim_{T\to\infty}
+\frac{1}{2T}
+\int_{-T}^{T}|x(t)|^2\,dt
+$$
+
+For a discrete-time signal:
+
+$$
+P=\lim_{N\to\infty}
+\frac{1}{2N+1}
+\sum_{n=-N}^{N}|x[n]|^2
+$$
 
 ## 5. Development Tools
 
@@ -84,8 +117,8 @@ By completing this project, I aim to classify signals using their mathematical p
 
 ## 7. Project Files
 
-- README.md — Project documentation.
-- project_02_signal_classification.ipynb — Python implementation and experiments.
+- `README.md` — Project documentation.
+- `project_02_signal_classification.ipynb` — Python implementation and experiments.
 
 ---
 
