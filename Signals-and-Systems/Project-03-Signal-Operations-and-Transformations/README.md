@@ -1,127 +1,88 @@
-# Project 02: Signal Classification
+# Project 03 — Signal Operations and Transformations
 
-**Subject:** Signals and Systems  
-**Author:** Ahmad Mahbubul Alam
+## Overview
 
-## 1. Overview
+This project explores fundamental mathematical operations and transformations applied to continuous-time and discrete-time signals.
 
-This project explores the classification of signals according to their mathematical properties.
+The objective is to understand how signals change when their amplitude, time position, temporal orientation or duration is modified.
 
-We will study periodicity, symmetry, energy, power, and the distinction between deterministic and random signals.
+Python, NumPy and Matplotlib are used to implement, visualise and analyse these operations.
 
-Python will be used to generate, analyse, and visualise different types of signals.
+## Learning Objectives
 
-## 2. Learning Objectives
+By completing this project, you will be able to:
 
-1. Distinguish between periodic and aperiodic signals.
-2. Identify even and odd signals.
-3. Understand energy and power signals.
-4. Distinguish deterministic and random signals.
-5. Calculate signal energy and average power.
-6. Verify signal properties mathematically and computationally.
+- Apply amplitude scaling to signals.
+- Perform signal addition and subtraction.
+- Understand time shifting, including delay and advance.
+- Apply time reversal.
+- Perform time compression and expansion.
+- Combine multiple signal transformations.
+- Distinguish between continuous-time and discrete-time transformations.
+- Implement and visualise signal operations using Python.
+- Relate signal transformations to wireless communication applications.
 
-## 3. Topics and Experiments
+## Topics Covered
 
-### Experiment 1: Periodic and Aperiodic Signals
+| Section | Topic |
+|---|---|
+| 3.1 | Amplitude Scaling |
+| 3.2 | Signal Addition and Subtraction |
+| 3.3 | Time Shifting |
+| 3.4 | Time Reversal |
+| 3.5 | Time Scaling |
+| 3.6 | Combined Signal Transformations |
+| 3.7 | Continuous-Time and Discrete-Time Transformations |
+| 3.8 | Applications in Signal Processing and Wireless Communications |
+| 3.9 | Implementation Procedure |
+| 3.10 | Implementation and Experiments |
+| 3.11 | Results and Observations |
+| 3.12 | Overall Comparison |
+| 3.13 | Conclusion |
 
-- Continuous-time periodic signals.
-- Discrete-time periodic signals.
-- Fundamental period.
-- Periodicity after sampling.
+## Practical Experiments
 
-### Experiment 2: Even and Odd Signals
+The notebook includes:
 
-- Even and odd signal definitions.
-- Symmetry properties.
-- Even-odd decomposition.
+1. Amplitude scaling experiments.
+2. Signal addition and subtraction.
+3. Time delay and advance.
+4. Time reversal.
+5. Time compression and expansion.
+6. Combined signal transformations.
+7. Discrete-time signal operations.
+8. Discrete-time upsampling.
+9. Numerical verification of mathematical transformations.
 
-### Experiment 3: Energy and Power Signals
-
-- Signal energy.
-- Average signal power.
-- Energy and power signal classification.
-
-### Experiment 4: Deterministic and Random Signals
-
-- Deterministic signals.
-- Random signals.
-- Introduction to noise.
-
-## 4. Mathematical Concepts
-
-### Continuous-Time Periodicity
-
-$$
-x(t+T)=x(t)
-$$
-
-### Discrete-Time Periodicity
-
-$$
-x[n+N]=x[n]
-$$
-
-### Even Signal
-
-$$
-x(-t)=x(t)
-$$
-
-### Odd Signal
-
-$$
-x(-t)=-x(t)
-$$
-
-### Continuous-Time Signal Energy
-
-$$
-E=\int_{-\infty}^{\infty}|x(t)|^2\,dt
-$$
-
-### Discrete-Time Signal Energy
-
-$$
-E=\sum_{n=-\infty}^{\infty}|x[n]|^2
-$$
-
-### Average Signal Power
-
-For a continuous-time signal:
-
-$$
-P=\lim_{T\to\infty}
-\frac{1}{2T}
-\int_{-T}^{T}|x(t)|^2\,dt
-$$
-
-For a discrete-time signal:
-
-$$
-P=\lim_{N\to\infty}
-\frac{1}{2N+1}
-\sum_{n=-N}^{N}|x[n]|^2
-$$
-
-## 5. Development Tools
+## Tools and Libraries
 
 - Python
 - NumPy
 - Matplotlib
-- SciPy
 - Google Colab
 
-## 6. Expected Outcomes
+## Applications
 
-By completing this project, I aim to classify signals using their mathematical properties, calculate their energy and power, and verify theoretical results through Python simulations.
+The concepts explored in this project provide a foundation for understanding:
 
-## 7. Project Files
+- Digital signal processing.
+- Signal synchronisation.
+- Sampling and resampling.
+- Wireless propagation delay.
+- Multipath signal combination.
+- Doppler effects.
+- Wireless receiver processing.
 
-- `README.md` — Project documentation.
-- `project_02_signal_classification.ipynb` — Python implementation and experiments.
+## Project Structure
 
----
+```text
+Project-03-Signal-Operations-and-Transformations/
+├── README.md
+└── project_03_signal_operations_and_transformations.ipynb
+```
 
-**Parent subject:** [Signals and Systems](../README.md)
+## Outcome
 
-**Main repository:** [Wireless Communication Learning](../../README.md)
+By completing this project, you will understand how fundamental mathematical operations modify signals and how to implement these transformations computationally.
+
+These concepts provide the foundation for studying continuous-time and discrete-time systems, linear time-invariant systems and convolution.
